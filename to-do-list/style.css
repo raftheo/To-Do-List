@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+:root{
+    --button:#707070;
+    --buttonText: #fff;
+      --hoverText:#ccc;
+    
+}
+/* body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+} */
+.container{
+    position: relative;
+    width: 850px;
+    height: 250px;
+    background: #fff;
+    border-radius: 30px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, .2);
+    overflow: hidden;
+    margin: 20px auto;
+    text-align: center;
+  
+}
+.container h2{
+    text-align: center;
+    margin: 20px;
+}
+.container input{
+    width: 70%;
+    padding: 13px 50px 13px 20px;
+    background: #eee;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+    padding: 10px;
+    margin: 10px;
+
+}
+
+button[type="submit"] {
+    background-color: var(--button);
+    color: var(--buttonText);
+    padding: 15px;
+    border: none;
+    border-radius: 2rem;
+}
+button[type="submit"]:hover{
+background: var(--hoverText);
+transition: .5s;
+}
+table{
+    width: 80%;
+    border-collapse: collapse;
+    margin: 10px auto;
+  
+}
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+ img{
+    width: 30px;
+    height: 30px;
+}
+tr.done td {
+    text-decoration: line-through;
+    color: gray;
+}
+
+input[type="checkbox"]{
+    width: 20px;
+    height: 20px;
+    transform: translateY(-5px);
+}

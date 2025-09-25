@@ -1,0 +1,15 @@
+<?php
+$host = 'localhost';
+$dbname = 'todo';
+$username = 'root';
+$password = '';
+
+try{
+    $conn = new PDO("mysql: host=$host;dbname=$dbname", $username,$password);
+    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+    //echo "ok";
+}
+catch(PDOException $e){
+    die("error" .$e-> getMessage());
+}
+?>
